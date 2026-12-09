@@ -1,12 +1,4 @@
-## Hi there 👋
-
-<!--
-**afiqahsyahirah65/afiqahsyahirah65** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-# Hi there, I'm Afiqah Syahirah binti Kamalzulaimi👋
-
+## Hi there I'm Afiqah Syahirah binti Kamalzulaimi👋
 
 Diploma in Information Technology (Digital Technology) student taking **DFP40443 - Full Stack Web Development** (Session 2 2026/2027) at **Politeknik Kuala Terengganu**, taught by **[En. Fareez](https://github.com/fare4z)**..
 
@@ -24,6 +16,12 @@ Diploma in Information Technology (Digital Technology) student taking **DFP40443
 - GitHub: https://github.com/afiqahsyahirah65
 - Email: afiqahsyahirah@student.pkt.edu.my
 - Website: https://afiqahsyahirah65.github.io
+
+<!--
+**afiqahsyahirah65/afiqahsyahirah65** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+Here are some ideas to get you started:
+
 
 
 -->
